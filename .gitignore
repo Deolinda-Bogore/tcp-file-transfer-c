@@ -1,0 +1,7 @@
+client
+server
+*.o
+server.log
+server_files/
+client_downloads/
+
